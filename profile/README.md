@@ -1,23 +1,31 @@
-# Santoro Capital UG — Zero-Upload Browser Software
+# Santoro Capital UG
 
-We build fast, deterministic specialist tools that run **100 % locally inside your browser** — enforced by `Content-Security-Policy: connect-src 'none'`. Zero cloud servers, zero file uploads, zero accounts, zero tracking.
+We make browser tools for working with files. Start with one of our free samples or [explore all five tools](https://santoro-capital-ug.github.io/).
 
----
+## Eine Rechnung, zwei Beträge
 
-## Live Privacy-First Products
+Im PDF der Musterrechnung stehen **1.190,00 €**, im eingebetteten XML **4.760,00 €**. Auch die IBAN weicht ab. Öffnen Sie die [BelegTresor-Demo](https://belegtresor.com/?demo=1&utm_source=profile_bt&utm_medium=referral), vergleichen Sie die Felder und speichern Sie die XML für die eigene Prüfung.
 
-| Product | What It Solves (in 5 Seconds) | Live Demo | Pro License |
-| :--- | :--- | :--- | :--- |
-| **[BelegTresor](https://santoro-capital-ug.github.io/belegtresor/)** | Catches hidden IBAN/amount tampering in German ZUGFeRD & XRechnung e-invoices (PDF vs. XML) and exports directly to **DATEV EXTF-700** + **GoBD Audit PDF**. | [Launch Live Demo →](https://santoro-capital-ug.github.io/belegtresor/?demo=1) | [€24 / yr](https://santorocapital.gumroad.com/l/belegtresor-pro) |
-| **[TabLinkPDF](https://santoro-capital-ug.github.io/tablinkpdf/)** | Merges 200+ page Canva PDFs and auto-links 3,000+ clickable **GoodNotes 6 & Notability** digital planner tabs with a live iPad touch-safety simulator. | [Launch Live Demo →](https://santoro-capital-ug.github.io/tablinkpdf/?demo=1) | [$15 Pass](https://santorocapital.gumroad.com/l/tablinkpdf-pass) · [$19/mo Pro](https://santorocapital.gumroad.com/l/tablinkpdf-pro) |
-| **[StitchHoop](https://santoro-capital-ug.github.io/stitchhoop/)** | View, convert, combine `.PES` / `.DST` / `.JEF` machine embroidery files and add raised 3D satin monograms right on **iPad or Chromebook** — no $1,000 Windows software. | [Launch Live Demo →](https://santoro-capital-ug.github.io/stitchhoop/?demo=1) | [$7 Weekend](https://santorocapital.gumroad.com/l/stitchhoop-weekend) · [$19 Lifetime](https://santorocapital.gumroad.com/l/stitchhoop-lifetime) |
-| **[GridWallVTT](https://santoro-capital-ug.github.io/gridwallvtt/)** | Fixes drifting Patreon/PDF battlemap grids, auto-traces vector walls & clickable doors with live 60fps torchlight, and exports to **Foundry VTT v12/v13** & `.dd2vtt`. | [Launch Live Demo →](https://santoro-capital-ug.github.io/gridwallvtt/?demo=1) | [$15 Lifetime](https://santorocapital.gumroad.com/l/gridwallvtt-pro) |
-| **[BedTaxCSV](https://santoro-capital-ug.github.io/bedtaxcsv/)** | Reconciles **Airbnb, Vrbo & Booking.com** municipal occupancy tax (TOT/HOT) across 20 US counties with penny-exact cross-month splits, Audit PDF & live-formula Excel. | [Launch Live Demo →](https://santoro-capital-ug.github.io/bedtaxcsv/?demo=1) | [$15 Pass](https://santorocapital.gumroad.com/l/bedtaxcsv-pass) · [$9/mo](https://santorocapital.gumroad.com/l/bedtaxcsv-monthly) |
+Im [kostenlosen DATEV-Muster](https://belegtresor.com/xrechnung-datev-extf-700?utm_source=profile_bt&utm_medium=referral) sehen Sie, welche der drei fiktiven Rechnungen in der Buchungsvorschau bleibt. Das Paket enthält die CSV, die Zuordnung in XML und den passenden Originalbeleg.
 
----
+[Quellcode](https://github.com/Santoro-Capital-UG/belegtresor) · [Prüfumfang und Preise](https://belegtresor.com/pricing.md) · [Pro für 24 € im Jahr](https://santorocapital.gumroad.com/l/belegtresor-pro)
 
-## Verifiable Zero-Upload Architecture
+## A linked PDF planner for every day of 2027
 
-Every tool above ships with strict browser-enforced `Content-Security-Policy: connect-src 'none'`:
-- Open Chrome/Safari DevTools → **Network** tab while processing your invoices, planners, embroidery files, battlemaps, or booking CSVs: **0 bytes ever leave your machine.**
-- Pro licenses activate once via our offline key portal ([colony-gumroad-hub.andreas-santoro.workers.dev/activate](https://colony-gumroad-hub.andreas-santoro.workers.dev/activate)) and verify locally offline via WebCrypto Ed25519.
+[Get the free 385-page planner](https://tablinkpdf.com/2027-goodnotes-digital-planner-hyperlink-template?utm_source=profile_tp&utm_medium=referral). Pick January, tap 1 and check that you land on Friday. The index also opens six notebooks. The page map shows how the months fit together.
+
+Designing your own planner? [Try a 20-page example in TabLinkPDF](https://tablinkpdf.com/?demo=1&utm_source=profile_tp&utm_medium=referral) or [inspect a file with broken links](https://tablinkpdf.com/?demo=audit&utm_source=profile_tp&utm_medium=referral). Export up to 15 pages with four master tabs for free.
+
+[Source](https://github.com/Santoro-Capital-UG/tablinkpdf) · [14 days from purchase for $15](https://santorocapital.gumroad.com/l/tablinkpdf-pass) · [Shop Pro for $19/month](https://santorocapital.gumroad.com/l/tablinkpdf-pro)
+
+## More tools
+
+- **[StitchHoop](https://santoro-capital-ug.github.io/stitchhoop/)** · [Preview an embroidery design](https://santoro-capital-ug.github.io/stitchhoop/?demo=1) and check the hoop fit. [$7 weekend](https://santorocapital.gumroad.com/l/stitchhoop-weekend) · [$19 lifetime](https://santorocapital.gumroad.com/l/stitchhoop-lifetime)
+- **[GridWallVTT](https://santoro-capital-ug.github.io/gridwallvtt/)** · [Align a map grid](https://santoro-capital-ug.github.io/gridwallvtt/?demo=1) and draw walls and doors. [$15 lifetime](https://santorocapital.gumroad.com/l/gridwallvtt-pro)
+- **[BedTaxCSV](https://santoro-capital-ug.github.io/bedtaxcsv/)** · [Split a stay across months](https://santoro-capital-ug.github.io/bedtaxcsv/?demo=1) and compare the tax figures. [$15 pass](https://santorocapital.gumroad.com/l/bedtaxcsv-pass) · [$9/month](https://santorocapital.gumroad.com/l/bedtaxcsv-monthly)
+
+## What stays on your device
+
+Each tool processes the files you select in your browser. The hosting service handles page requests and downloads. Our two product sites count visits and selected actions. Purchases go through Gumroad. The [activation portal](https://colony-gumroad-hub.andreas-santoro.workers.dev/activate) verifies a purchase online and issues a signed key that the app can check locally.
+
+[Impressum und Datenschutz](https://belegtresor.com/impressum) · [Operator and privacy](https://tablinkpdf.com/imprint)
