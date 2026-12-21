@@ -4,6 +4,8 @@ We make browser tools for working with files. Start with one of our free samples
 
 ## Eine Rechnung, zwei Beträge
 
+Die Buchung ist da, der Beleg fehlt? [Prüfen Sie den Beleglink](https://belegtresor.com/datev-beleglink-pruefen?utm_source=beleglink_profile&utm_medium=referral&utm_campaign=winter_2026_12) im Browser. Mit zwei Musterfällen sehen Sie, wann eine ID aus der CSV zur Zuordnung in der XML-Datei passt.
+
 Im PDF der Musterrechnung stehen **1.190,00 €**, im eingebetteten XML **4.760,00 €**. Auch die IBAN weicht ab. Öffnen Sie die [BelegTresor-Demo](https://belegtresor.com/?demo=1&utm_source=profile_bt&utm_medium=referral), vergleichen Sie die Felder und speichern Sie die XML für die eigene Prüfung.
 
 Im [kostenlosen DATEV-Muster](https://belegtresor.com/xrechnung-datev-extf-700?utm_source=profile_bt&utm_medium=referral) sehen Sie, welche der drei fiktiven Rechnungen in der Buchungsvorschau bleibt. Das Paket enthält die CSV, die Zuordnung in XML und den passenden Originalbeleg.
@@ -11,6 +13,8 @@ Im [kostenlosen DATEV-Muster](https://belegtresor.com/xrechnung-datev-extf-700?u
 [Quellcode](https://github.com/Santoro-Capital-UG/belegtresor) · [Prüfumfang und Preise](https://belegtresor.com/pricing.md) · [Pro für 24 € im Jahr](https://santorocapital.gumroad.com/l/belegtresor-pro)
 
 ## A linked PDF planner for every day of 2027
+
+[Choose a Monday or Sunday start](https://tablinkpdf.com/2027-weekly-planner-goodnotes?utm_source=weekly_profile&utm_medium=referral&utm_campaign=winter_2026_12) for the free 67-page weekly planner. Tap a date to open its week, then tap a day heading to go back to the month.
 
 [Get the free 385-page planner](https://tablinkpdf.com/2027-goodnotes-digital-planner-hyperlink-template?utm_source=profile_tp&utm_medium=referral). Pick January, tap 1 and check that you land on Friday. The index also opens six notebooks. The page map shows how the months fit together.
 
