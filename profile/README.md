@@ -1,6 +1,12 @@
 # Santoro Capital UG
 
-We make browser tools for working with files. Start with one of our free samples or [explore all five tools](https://santoro-capital-ug.github.io/).
+Our tools run in your browser. Try a sample, then use your own files without uploading them. [Explore all five tools](https://santoro-capital-ug.github.io/).
+
+## Selling a planner made in two Canva files?
+
+[Try the jump from January to July](https://tablinkpdf.com/canva-pdf-merger-over-200-pages?utm_source=studio_profile&utm_medium=referral&utm_campaign=two_files) in a 385-page project. January is in the first PDF. July is in the second. Download the two-page test and tap **JUL**, then **JAN** in your reader.
+
+[Use your own PDFs](https://tablinkpdf.com/#files) to add month tabs and check a link before paying. Up to 15 pages and four master tabs are free. The [one-time $15 pass](https://santorocapital.gumroad.com/l/tablinkpdf-pass) unlocks the full export for 14 days from purchase.
 
 ## Eine Rechnung, zwei Beträge
 
@@ -12,15 +18,15 @@ Im [kostenlosen DATEV-Muster](https://belegtresor.com/xrechnung-datev-extf-700?u
 
 [Quellcode](https://github.com/Santoro-Capital-UG/belegtresor) · [Prüfumfang und Preise](https://belegtresor.com/pricing.md) · [Pro für 24 € im Jahr](https://santorocapital.gumroad.com/l/belegtresor-pro)
 
-## A linked PDF planner for every day of 2027
+## Free planners for 2027
 
 [Choose a Monday or Sunday start](https://tablinkpdf.com/2027-weekly-planner-goodnotes?utm_source=weekly_profile&utm_medium=referral&utm_campaign=winter_2026_12) for the free 67-page weekly planner. Tap a date to open its week, then tap a day heading to go back to the month.
 
 [Get the free 385-page planner](https://tablinkpdf.com/2027-goodnotes-digital-planner-hyperlink-template?utm_source=profile_tp&utm_medium=referral). Pick January, tap 1 and check that you land on Friday. The index also opens six notebooks. The page map shows how the months fit together.
 
-Designing your own planner? [Try a 20-page example in TabLinkPDF](https://tablinkpdf.com/?demo=1&utm_source=profile_tp&utm_medium=referral) or [inspect a file with broken links](https://tablinkpdf.com/?demo=audit&utm_source=profile_tp&utm_medium=referral). Export up to 15 pages with four master tabs for free.
+[Try a 20-page example in TabLinkPDF](https://tablinkpdf.com/?demo=1&utm_source=profile_tp&utm_medium=referral) or [inspect a file with broken links](https://tablinkpdf.com/?demo=audit&utm_source=profile_tp&utm_medium=referral).
 
-[Source](https://github.com/Santoro-Capital-UG/tablinkpdf) · [14 days from purchase for $15](https://santorocapital.gumroad.com/l/tablinkpdf-pass) · [Shop Pro for $19/month](https://santorocapital.gumroad.com/l/tablinkpdf-pro)
+[Source](https://github.com/Santoro-Capital-UG/tablinkpdf) · [Shop Pro for $19/month](https://santorocapital.gumroad.com/l/tablinkpdf-pro)
 
 ## More tools
 
